@@ -1,0 +1,120 @@
+
+    Document name:pdfs\1_Educational_doc.pdf
+    Query:hii
+    Retrieved chunks: 4
+    Similarity scores:[0.537960708, 0.537960708, 0.537960708, 0.537960708]
+    Sources:['chunk 6.0', 'chunk 6.0', 'chunk 6.0', 'chunk 6.0']
+    Answer:Error: Unable to generate response. (404)
+    Evaluation:TBD
+
+    Document name:pdfs\1_Educational_doc.pdf
+    Query:what is this document about?
+    Retrieved chunks: 4
+    Similarity scores:[0.594928324, 0.594928324, 0.594928324, 0.594928324]
+    Sources:['chunk 2.0', 'chunk 2.0', 'chunk 2.0', 'chunk 2.0']
+    Answer:Error: Unable to generate response. (404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.)
+    Evaluation:TBD
+
+    Document name:pdfs\1_Educational_doc.pdf
+    Query:hii
+    Retrieved chunks: 4
+    Similarity scores:[0.537960708, 0.537960708, 0.537960708, 0.537960708]
+    Sources:['chunk 6.0', 'chunk 6.0', 'chunk 6.0', 'chunk 6.0']
+    Answer:Error: Unable to generate response. (API Error 404: {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-pro is not found for API version v1, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+    "status": "NOT_FOUND"
+  }
+}
+)
+    Evaluation:TBD
+
+    Document name:pdfs\1_Educational_doc.pdf
+    Query:tell me about this pdf
+    Retrieved chunks: 4
+    Similarity scores:[0.572326541, 0.572326541, 0.572326541, 0.572326541]
+    Sources:['chunk 2.0', 'chunk 2.0', 'chunk 2.0', 'chunk 2.0']
+    Answer:Error: Unable to generate response. (API Error 404: )
+    Evaluation:TBD
+
+    Document name:pdfs\1_Educational_doc.pdf
+    Query:hii
+    Retrieved chunks: 4
+    Similarity scores:[0.537960708, 0.537960708, 0.537960708, 0.537960708]
+    Sources:['chunk 6.0', 'chunk 6.0', 'chunk 6.0', 'chunk 6.0']
+    Answer:Error: Unable to generate response. (API Error 400: {
+  "error": {
+    "code": 400,
+    "message": "Invalid JSON payload received. Unknown name \"maxOutputTokens\": Cannot find field.",
+    "status": "INVALID_ARGUMENT",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.BadRequest",
+        "fieldViolations": [
+          {
+            "description": "Invalid JSON payload received. Unknown name \"maxOutputTokens\": Cannot find field."
+          }
+        ]
+      }
+    ]
+  }
+}
+)
+    Evaluation:TBD
+
+    Document name:pdfs\1_Educational_doc.pdf
+    Query:tell me about this pdf
+    Retrieved chunks: 4
+    Similarity scores:[0.572368383, 0.572326541, 0.572326541, 0.572326541]
+    Sources:['chunk 2.0', 'chunk 2.0', 'chunk 2.0', 'chunk 2.0']
+    Answer:Error: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    Evaluation:TBD
+
+    Document name:pdfs\1_Educational_doc.pdf
+    Query:hii, tell me about the uplaoded pdf
+    Retrieved chunks: 0
+    Similarity scores:[]
+    Sources:[]
+    Answer:Error: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    Evaluation:TBD
+
+    Document name:pdfs\1_Educational_doc.pdf
+    Query:tell me about this concept
+    Retrieved chunks: 0
+    Similarity scores:[]
+    Sources:[]
+    Answer:Error: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    Evaluation:TBD
+
+    Document name:pdfs\1_Educational_doc.pdf
+    Query:hii
+    Retrieved chunks: 4
+    Similarity scores:[0.537960708, 0.537960708, 0.537960708, 0.537960708]
+    Sources:['chunk 6.0', 'chunk 6.0', 'chunk 6.0', 'chunk 6.0']
+    Answer:Error: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    Evaluation:TBD
+
+    Document name:pdfs\1_Educational_doc.pdf
+    Query:what this pdf about??
+    Retrieved chunks: 4
+    Similarity scores:[0.569546878, 0.569546878, 0.569546878, 0.569546878]
+    Sources:['chunk 2.0', 'chunk 2.0', 'chunk 2.0', 'chunk 2.0']
+    Answer:An error occurred while processing your request: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    Evaluation:TBD
+
+    Document name:pdfs\1_Educational_doc.pdf
+    Query:analyse this pdf
+    Retrieved chunks: 4
+    Similarity scores:[0.568914235, 0.568914235, 0.568914235, 0.568914235]
+    Sources:['chunk 2.0', 'chunk 2.0', 'chunk 2.0', 'chunk 2.0']
+    Answer:An error occurred: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    Evaluation:TBD
+
+    Document name:pdfs\1_Educational_doc.pdf
+    Query:hii
+    Retrieved chunks: 4
+    Similarity scores:[0.537960708, 0.537960708, 0.537960708, 0.537960708]
+    Sources:['chunk 6.0', 'chunk 6.0', 'chunk 6.0', 'chunk 6.0']
+    Answer:An error occurred: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    Evaluation:TBD
